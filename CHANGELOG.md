@@ -1,5 +1,18 @@
 # Changelog
 
+## [v0.0.19](https://github.com/monitoring-forge/mackerel-plugin-log-counter/compare/v0.0.18...v0.0.19) - 2026-12-29
+
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/73
+- go: bump the dependencies group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/76
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/77
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/78
+- go: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/80
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/81
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/82
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/83
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/84
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/85
+
 ## [v0.0.18](https://github.com/monitoring-forge/mackerel-plugin-log-counter/compare/v0.0.17...v0.0.18) - 2026-11-04
 
 - feat: implement validation for options and refactor LogCounterPlugin … by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-log-counter/pull/54
