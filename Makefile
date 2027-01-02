@@ -1,4 +1,4 @@
-VERSION=0.0.19
+VERSION=0.0.20
 LDFLAGS=-ldflags "-w -s -X main.version=${VERSION}"
 all: mackerel-plugin-log-counter
 
